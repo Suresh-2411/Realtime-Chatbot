@@ -17,10 +17,10 @@ const chatbotReply = (msg) => {
 
 const socketHandler = (io) => {
   io.on("connection", (socket) => {
-    console.log("🟢 User Connected:", socket.id);
+    console.log("User Connected:", socket.id);
 
     socket.on("sendMessage", async (message) => {
-      // Save user message
+      ////// For To Save user message /////////
       const userMsg = await Message.create({
         sender: "user",
         text: message
@@ -28,7 +28,7 @@ const socketHandler = (io) => {
 
       io.emit("receiveMessage", userMsg);
 
-      // Bot reply after delay
+      //////// For Bot reply /////////
       setTimeout(async () => {
         const botText = chatbotReply(message);
 
@@ -42,7 +42,7 @@ const socketHandler = (io) => {
     });
 
     socket.on("disconnect", () => {
-      console.log("🔴 User Disconnected");
+      console.log("User Disconnected");
     });
   });
 };

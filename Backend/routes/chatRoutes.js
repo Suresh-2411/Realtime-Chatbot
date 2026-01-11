@@ -3,7 +3,7 @@ const Message = require("../models/Message");
 
 const router = express.Router();
 
-// Get all chat messages
+///////////// For Getting all chat messages //////////
 router.get("/", async (req, res) => {
   try {
     const messages = await Message.find().sort({ createdAt: 1 });
