@@ -1,0 +1,70 @@
+/* DARK THEME */
+.dark-theme {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+/* LIGHT THEME */
+.light-theme {
+  background-color: #f8fafc;
+  color: #020617;
+}
+
+/* Chat container */
+.chat-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Dark chat box */
+.dark-theme .chat-container {
+  background: #020617;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Light chat box */
+.light-theme .chat-container {
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Messages area */
+.messages {
+  height: 350px;
+  overflow-y: auto;
+}
+
+/* Message bubbles */
+.message {
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 18px;
+  max-width: 75%;
+}
+
+/* User message */
+.user {
+  background-color: #2563eb;
+  color: #fff;
+  margin-left: auto;
+}
+
+/* Bot message */
+.bot {
+  background-color: #64748b;
+  color: #fff;
+  margin-right: auto;
+}
+
+/* Input */
+input.form-control {
+  background: inherit;
+  color: inherit;
+}
+
+input.form-control::placeholder {
+  color: #94a3b8;
+}
